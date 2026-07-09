@@ -1,0 +1,58 @@
+public final class dev/ic/kotlin/crypto/vetkd/DerivedPublicKey {
+	public static final field Companion Ldev/ic/kotlin/crypto/vetkd/DerivedPublicKey$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/G2Point;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun publicKeyBytes ()[B
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/DerivedPublicKey$Companion {
+	public final fun deserialize ([B)Ldev/ic/kotlin/crypto/vetkd/DerivedPublicKey;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/EncryptedVetKey {
+	public static final field Companion Ldev/ic/kotlin/crypto/vetkd/EncryptedVetKey$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/G1Point;Ldev/ic/kotlin/crypto/bls12381/G2Point;Ldev/ic/kotlin/crypto/bls12381/G1Point;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun decryptAndVerify (Ldev/ic/kotlin/crypto/vetkd/TransportSecretKey;Ldev/ic/kotlin/crypto/vetkd/DerivedPublicKey;[B)Ldev/ic/kotlin/crypto/vetkd/VetKey;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/EncryptedVetKey$Companion {
+	public final fun deserialize ([B)Ldev/ic/kotlin/crypto/vetkd/EncryptedVetKey;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/IbeCiphertext {
+	public static final field Companion Ldev/ic/kotlin/crypto/vetkd/IbeCiphertext$Companion;
+	public synthetic fun <init> ([BLdev/ic/kotlin/crypto/bls12381/G2Point;[B[BLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun decrypt (Ldev/ic/kotlin/crypto/vetkd/VetKey;)[B
+	public final fun serialize ()[B
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/IbeCiphertext$Companion {
+	public final fun deserialize ([B)Ldev/ic/kotlin/crypto/vetkd/IbeCiphertext;
+	public final fun encrypt (Ldev/ic/kotlin/crypto/vetkd/DerivedPublicKey;[B[B[B)Ldev/ic/kotlin/crypto/vetkd/IbeCiphertext;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/TransportSecretKey {
+	public static final field Companion Ldev/ic/kotlin/crypto/vetkd/TransportSecretKey$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/Scalar;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun publicKeyBytes ()[B
+	public final fun serialize ()[B
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/TransportSecretKey$Companion {
+	public final fun deserialize ([B)Ldev/ic/kotlin/crypto/vetkd/TransportSecretKey;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/VetKey {
+	public static final field Companion Ldev/ic/kotlin/crypto/vetkd/VetKey$Companion;
+	public final fun deriveSymmetricKey (Ljava/lang/String;I)[B
+	public final fun serialize ()[B
+	public final fun signatureBytes ()[B
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/VetKey$Companion {
+	public final fun deserialize ([B)Ldev/ic/kotlin/crypto/vetkd/VetKey;
+}
+
+public final class dev/ic/kotlin/crypto/vetkd/VetKeyKt {
+	public static final fun deriveSymmetricKeyFromBytes ([BLjava/lang/String;I)[B
+}
+

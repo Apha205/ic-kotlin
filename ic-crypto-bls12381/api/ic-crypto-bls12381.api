@@ -1,0 +1,225 @@
+public final class dev/ic/kotlin/crypto/bls12381/Fp {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Fp$Companion;
+	public synthetic fun <init> (Ljava/math/BigInteger;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/math/BigInteger;
+	public fun hashCode ()I
+	public final fun invert ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun isZero ()Z
+	public final fun lexicographicallyLargest ()Z
+	public final fun minus (Ldev/ic/kotlin/crypto/bls12381/Fp;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/Fp;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun pow (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun sgn0 ()I
+	public final fun sqrt ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun square ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun times (Ldev/ic/kotlin/crypto/bls12381/Fp;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun toBytes ()[B
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp$Companion {
+	public final fun fromBytes ([B)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun getONE ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun getP ()Ljava/math/BigInteger;
+	public final fun getP_MINUS_1_DIV_2 ()Ljava/math/BigInteger;
+	public final fun getZERO ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun of (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun ofHex (Ljava/lang/String;)Ldev/ic/kotlin/crypto/bls12381/Fp;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp12 {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Fp12$Companion;
+	public fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp6;Ldev/ic/kotlin/crypto/bls12381/Fp6;)V
+	public final fun conjugate ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun frobenius ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun getC0 ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun getC1 ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public fun hashCode ()I
+	public final fun invert ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun isZero ()Z
+	public final fun minus (Ldev/ic/kotlin/crypto/bls12381/Fp12;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun mulBy014 (Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/Fp12;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun pow (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun square ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun times (Ldev/ic/kotlin/crypto/bls12381/Fp12;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp12$Companion {
+	public final fun getONE ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun getZERO ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp2 {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Fp2$Companion;
+	public fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp;Ldev/ic/kotlin/crypto/bls12381/Fp;)V
+	public final fun conjugate ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun frobenius ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getC0 ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun getC1 ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public fun hashCode ()I
+	public final fun invert ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun isZero ()Z
+	public final fun lexicographicallyLargest ()Z
+	public final fun minus (Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun mulByFp (Ldev/ic/kotlin/crypto/bls12381/Fp;)Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun mulByNonresidue ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun pow (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun sgn0 ()I
+	public final fun sqrt ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun square ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun times (Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp2$Companion {
+	public final fun getONE ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getZERO ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp6 {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Fp6$Companion;
+	public fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun frobenius ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun getC0 ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getC1 ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getC2 ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public fun hashCode ()I
+	public final fun invert ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun isZero ()Z
+	public final fun minus (Ldev/ic/kotlin/crypto/bls12381/Fp6;)Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun mulBy01 (Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun mulBy1 (Ldev/ic/kotlin/crypto/bls12381/Fp2;)Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun mulByNonresidue ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/Fp6;)Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun square ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun times (Ldev/ic/kotlin/crypto/bls12381/Fp6;)Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Fp6$Companion {
+	public final fun getONE ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+	public final fun getZERO ()Ldev/ic/kotlin/crypto/bls12381/Fp6;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/G1Point {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/G1Point$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp;Ldev/ic/kotlin/crypto/bls12381/Fp;Ldev/ic/kotlin/crypto/bls12381/Fp;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun double ()Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getX ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun getY ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public final fun getZ ()Ldev/ic/kotlin/crypto/bls12381/Fp;
+	public fun hashCode ()I
+	public final fun isIdentity ()Z
+	public final fun isInSubgroup ()Z
+	public final fun isOnCurve ()Z
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/G1Point;)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun scalarMul (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun scalarMul (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun toCompressed ()[B
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/G1Point;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/G1Point$Companion {
+	public final fun fromAffineUnchecked (Ldev/ic/kotlin/crypto/bls12381/Fp;Ldev/ic/kotlin/crypto/bls12381/Fp;)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun fromCompressed ([B)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun getCOFACTOR ()Ljava/math/BigInteger;
+	public final fun getGENERATOR ()Ldev/ic/kotlin/crypto/bls12381/G1Point;
+	public final fun getIDENTITY ()Ldev/ic/kotlin/crypto/bls12381/G1Point;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/G2Point {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/G2Point$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;Ldev/ic/kotlin/crypto/bls12381/Fp2;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun double ()Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getX ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getY ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public final fun getZ ()Ldev/ic/kotlin/crypto/bls12381/Fp2;
+	public fun hashCode ()I
+	public final fun isIdentity ()Z
+	public final fun isInSubgroup ()Z
+	public final fun isOnCurve ()Z
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/G2Point;)Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public final fun scalarMul (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public final fun scalarMul (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public final fun toCompressed ()[B
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/G2Point;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/G2Point$Companion {
+	public final fun fromCompressed ([B)Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public final fun getGENERATOR ()Ldev/ic/kotlin/crypto/bls12381/G2Point;
+	public final fun getIDENTITY ()Ldev/ic/kotlin/crypto/bls12381/G2Point;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Gt {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Gt$Companion;
+	public synthetic fun <init> (Ldev/ic/kotlin/crypto/bls12381/Fp12;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public fun hashCode ()I
+	public final fun isIdentity ()Z
+	public final fun pow (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/Gt;
+	public final fun toBytes ()[B
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Gt$Companion {
+	public final fun fromFp12 (Ldev/ic/kotlin/crypto/bls12381/Fp12;)Ldev/ic/kotlin/crypto/bls12381/Gt;
+	public final fun getIDENTITY ()Ldev/ic/kotlin/crypto/bls12381/Gt;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/HashToCurve {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/bls12381/HashToCurve;
+	public final fun expandMessageXmd ([B[BI)[B
+	public final fun hashToG1 ([B[B)Ldev/ic/kotlin/crypto/bls12381/G1Point;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Pairing {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/bls12381/Pairing;
+	public final fun finalExponentiation (Ldev/ic/kotlin/crypto/bls12381/Fp12;)Ldev/ic/kotlin/crypto/bls12381/Gt;
+	public final fun millerLoop (Ldev/ic/kotlin/crypto/bls12381/G1Point;Ldev/ic/kotlin/crypto/bls12381/G2Point;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun multiMillerLoop (Ljava/util/List;)Ldev/ic/kotlin/crypto/bls12381/Fp12;
+	public final fun pairing (Ldev/ic/kotlin/crypto/bls12381/G1Point;Ldev/ic/kotlin/crypto/bls12381/G2Point;)Ldev/ic/kotlin/crypto/bls12381/Gt;
+	public final fun verifyBlsSignatureAugmented (Ldev/ic/kotlin/crypto/bls12381/G2Point;[BLdev/ic/kotlin/crypto/bls12381/G1Point;)Z
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Scalar {
+	public static final field Companion Ldev/ic/kotlin/crypto/bls12381/Scalar$Companion;
+	public synthetic fun <init> (Ljava/math/BigInteger;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/math/BigInteger;
+	public fun hashCode ()I
+	public final fun invert ()Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun isZero ()Z
+	public final fun minus (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun plus (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun times (Ldev/ic/kotlin/crypto/bls12381/Scalar;)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun toBytes ()[B
+	public fun toString ()Ljava/lang/String;
+	public final fun unaryMinus ()Ldev/ic/kotlin/crypto/bls12381/Scalar;
+}
+
+public final class dev/ic/kotlin/crypto/bls12381/Scalar$Companion {
+	public final fun fromBytes ([B)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun fromBytesWide ([B)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun getONE ()Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun getR ()Ljava/math/BigInteger;
+	public final fun getZERO ()Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun hashToScalar ([B[B)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+	public final fun of (Ljava/math/BigInteger;)Ldev/ic/kotlin/crypto/bls12381/Scalar;
+}
+

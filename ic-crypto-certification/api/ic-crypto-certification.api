@@ -1,0 +1,147 @@
+public abstract interface class dev/ic/kotlin/crypto/certification/BlsVerifier {
+	public abstract fun verifySignature ([B[B[B)Z
+}
+
+public final class dev/ic/kotlin/crypto/certification/Certificate {
+	public static final field Companion Ldev/ic/kotlin/crypto/certification/Certificate$Companion;
+	public fun <init> (Ldev/ic/kotlin/crypto/certification/HashTree;[BLdev/ic/kotlin/crypto/certification/Delegation;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDelegation ()Ldev/ic/kotlin/crypto/certification/Delegation;
+	public final fun getSignature ()[B
+	public final fun getTree ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public fun hashCode ()I
+}
+
+public final class dev/ic/kotlin/crypto/certification/Certificate$Companion {
+	public final fun fromCbor ([B)Ldev/ic/kotlin/crypto/certification/Certificate;
+}
+
+public abstract class dev/ic/kotlin/crypto/certification/CertificateVerificationResult {
+}
+
+public final class dev/ic/kotlin/crypto/certification/CertificateVerificationResult$Failed : dev/ic/kotlin/crypto/certification/CertificateVerificationResult {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/ic/kotlin/crypto/certification/CertificateVerificationResult$Failed;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/crypto/certification/CertificateVerificationResult$Failed;Ljava/lang/String;ILjava/lang/Object;)Ldev/ic/kotlin/crypto/certification/CertificateVerificationResult$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getReason ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/CertificateVerificationResult$Ok : dev/ic/kotlin/crypto/certification/CertificateVerificationResult {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/certification/CertificateVerificationResult$Ok;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/CertificateVerifier {
+	public static final field Companion Ldev/ic/kotlin/crypto/certification/CertificateVerifier$Companion;
+	public static final field MAX_DELEGATION_DEPTH I
+	public fun <init> ([BLdev/ic/kotlin/crypto/certification/BlsVerifier;)V
+	public final fun verify (Ldev/ic/kotlin/crypto/certification/Certificate;[B)Ldev/ic/kotlin/crypto/certification/CertificateVerificationResult;
+}
+
+public final class dev/ic/kotlin/crypto/certification/CertificateVerifier$Companion {
+	public final fun extractRawKey ([B)[B
+}
+
+public final class dev/ic/kotlin/crypto/certification/Delegation {
+	public fun <init> ([B[B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCertificate ()[B
+	public final fun getSubnetId ()[B
+	public fun hashCode ()I
+}
+
+public abstract class dev/ic/kotlin/crypto/certification/HashTree {
+	public static final field Companion Ldev/ic/kotlin/crypto/certification/HashTree$Companion;
+	public final fun lookup (Ljava/util/List;)Ldev/ic/kotlin/crypto/certification/LookupResult;
+	public abstract fun reconstruct ()[B
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Companion {
+	public final fun fromCbor (Ldev/ic/kotlin/cbor/CborValue;)Ldev/ic/kotlin/crypto/certification/HashTree;
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Empty : dev/ic/kotlin/crypto/certification/HashTree {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/certification/HashTree$Empty;
+	public fun reconstruct ()[B
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Fork : dev/ic/kotlin/crypto/certification/HashTree {
+	public fun <init> (Ldev/ic/kotlin/crypto/certification/HashTree;Ldev/ic/kotlin/crypto/certification/HashTree;)V
+	public final fun component1 ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public final fun component2 ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public final fun copy (Ldev/ic/kotlin/crypto/certification/HashTree;Ldev/ic/kotlin/crypto/certification/HashTree;)Ldev/ic/kotlin/crypto/certification/HashTree$Fork;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/crypto/certification/HashTree$Fork;Ldev/ic/kotlin/crypto/certification/HashTree;Ldev/ic/kotlin/crypto/certification/HashTree;ILjava/lang/Object;)Ldev/ic/kotlin/crypto/certification/HashTree$Fork;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLeft ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public final fun getRight ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public fun hashCode ()I
+	public fun reconstruct ()[B
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Labeled : dev/ic/kotlin/crypto/certification/HashTree {
+	public fun <init> ([BLdev/ic/kotlin/crypto/certification/HashTree;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLabel ()[B
+	public final fun getSubtree ()Ldev/ic/kotlin/crypto/certification/HashTree;
+	public fun hashCode ()I
+	public fun reconstruct ()[B
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Leaf : dev/ic/kotlin/crypto/certification/HashTree {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getData ()[B
+	public fun hashCode ()I
+	public fun reconstruct ()[B
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/HashTree$Pruned : dev/ic/kotlin/crypto/certification/HashTree {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHash ()[B
+	public fun hashCode ()I
+	public fun reconstruct ()[B
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/IcRootKey {
+	public static final field DER_PREFIX_LENGTH I
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/certification/IcRootKey;
+	public static final field RAW_KEY_LENGTH I
+	public final fun getDER_PREFIX ()[B
+	public final fun getMAINNET_DER ()[B
+	public final fun getMAINNET_RAW ()[B
+}
+
+public abstract class dev/ic/kotlin/crypto/certification/LookupResult {
+}
+
+public final class dev/ic/kotlin/crypto/certification/LookupResult$Absent : dev/ic/kotlin/crypto/certification/LookupResult {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/certification/LookupResult$Absent;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/LookupResult$Found : dev/ic/kotlin/crypto/certification/LookupResult {
+	public fun <init> ([B)V
+	public final fun component1 ()[B
+	public final fun copy ([B)Ldev/ic/kotlin/crypto/certification/LookupResult$Found;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/crypto/certification/LookupResult$Found;[BILjava/lang/Object;)Ldev/ic/kotlin/crypto/certification/LookupResult$Found;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()[B
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/crypto/certification/LookupResult$Unknown : dev/ic/kotlin/crypto/certification/LookupResult {
+	public static final field INSTANCE Ldev/ic/kotlin/crypto/certification/LookupResult$Unknown;
+	public fun toString ()Ljava/lang/String;
+}
+

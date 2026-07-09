@@ -1,0 +1,14 @@
+public final class dev/ic/kotlin/android/IcDispatchers {
+	public static final field INSTANCE Ldev/ic/kotlin/android/IcDispatchers;
+	public final fun getCrypto ()Lkotlinx/coroutines/CoroutineDispatcher;
+	public final fun getIo ()Lkotlinx/coroutines/CoroutineDispatcher;
+	public final fun resetToDefaults ()V
+	public final fun setCrypto (Lkotlinx/coroutines/CoroutineDispatcher;)V
+	public final fun setIo (Lkotlinx/coroutines/CoroutineDispatcher;)V
+}
+
+public final class dev/ic/kotlin/android/SecureRandomFactory {
+	public static final field INSTANCE Ldev/ic/kotlin/android/SecureRandomFactory;
+	public final fun create ()Ljava/security/SecureRandom;
+}
+

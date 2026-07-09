@@ -1,0 +1,202 @@
+public class dev/ic/kotlin/agent/AgentException : java/lang/Exception {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class dev/ic/kotlin/agent/AnonymousIdentity : dev/ic/kotlin/agent/Identity {
+	public static final field INSTANCE Ldev/ic/kotlin/agent/AnonymousIdentity;
+	public fun getSenderPrincipal ()Ldev/ic/kotlin/candid/Principal;
+	public fun sign ([BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class dev/ic/kotlin/agent/Ed25519Identity : dev/ic/kotlin/agent/Identity {
+	public static final field Companion Ldev/ic/kotlin/agent/Ed25519Identity$Companion;
+	public fun <init> ([B)V
+	public fun getSenderPrincipal ()Ldev/ic/kotlin/candid/Principal;
+	public fun sign ([BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class dev/ic/kotlin/agent/Ed25519Identity$Companion {
+	public final fun getED25519_DER_PREFIX ()[B
+}
+
+public final class dev/ic/kotlin/agent/EnvelopeKt {
+	public static final fun buildCallEnvelope (Ldev/ic/kotlin/candid/Principal;Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJ[BLdev/ic/kotlin/agent/Identity;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun buildQueryEnvelope (Ldev/ic/kotlin/candid/Principal;Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJ[BLdev/ic/kotlin/agent/Identity;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun buildReadStateEnvelope (Ldev/ic/kotlin/candid/Principal;Ldev/ic/kotlin/candid/Principal;JLjava/util/List;Ldev/ic/kotlin/agent/Identity;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun computeContentRequestId (Ljava/lang/String;Ldev/ic/kotlin/candid/Principal;Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJ[BLjava/util/List;)[B
+}
+
+public abstract interface class dev/ic/kotlin/agent/HttpTransport {
+	public abstract fun call (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun query (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun readState (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun status (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class dev/ic/kotlin/agent/IcAgent {
+	public static final field DEFAULT_MAX_POLL_INTERVAL_MS J
+	public static final field DEFAULT_POLL_INTERVAL_MS J
+	public static final field DEFAULT_POLL_TIMEOUT_MS J
+	public fun <init> (Ldev/ic/kotlin/agent/HttpTransport;Ldev/ic/kotlin/agent/Identity;JJJ)V
+	public synthetic fun <init> (Ldev/ic/kotlin/agent/HttpTransport;Ldev/ic/kotlin/agent/Identity;JJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun call (Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJ[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun call$default (Ldev/ic/kotlin/agent/IcAgent;Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJ[BLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public final fun fetchRootKey (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun query (Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun query$default (Ldev/ic/kotlin/agent/IcAgent;Ldev/ic/kotlin/candid/Principal;Ljava/lang/String;[BJLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+}
+
+public abstract interface class dev/ic/kotlin/agent/Identity {
+	public abstract fun getSenderPrincipal ()Ldev/ic/kotlin/candid/Principal;
+	public abstract fun sign ([BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class dev/ic/kotlin/agent/OkHttpTransport : dev/ic/kotlin/agent/HttpTransport {
+	public static final field INITIAL_RETRY_DELAY_MS J
+	public static final field MAX_RETRIES I
+	public static final field MAX_RETRY_DELAY_MS J
+	public fun <init> (Ljava/lang/String;Lokhttp3/OkHttpClient;)V
+	public fun call (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun query (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun readState (Ldev/ic/kotlin/candid/Principal;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun status (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class dev/ic/kotlin/agent/PollTimeoutException : dev/ic/kotlin/agent/AgentException {
+	public fun <init> (Ljava/lang/String;)V
+}
+
+public final class dev/ic/kotlin/agent/RejectedException : dev/ic/kotlin/agent/AgentException {
+	public fun <init> (JLjava/lang/String;Ljava/lang/String;)V
+	public final fun getErrorCode ()Ljava/lang/String;
+	public final fun getRejectCode ()J
+	public final fun getRejectMessage ()Ljava/lang/String;
+}
+
+public abstract class dev/ic/kotlin/agent/Reply {
+}
+
+public final class dev/ic/kotlin/agent/Reply$Rejected : dev/ic/kotlin/agent/Reply {
+	public fun <init> (JLjava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()J
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (JLjava/lang/String;Ljava/lang/String;)Ldev/ic/kotlin/agent/Reply$Rejected;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/Reply$Rejected;JLjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/ic/kotlin/agent/Reply$Rejected;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()J
+	public final fun getErrorCode ()Ljava/lang/String;
+	public final fun getMessage ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/Reply$Replied : dev/ic/kotlin/agent/Reply {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getArg ()[B
+	public fun hashCode ()I
+}
+
+public abstract class dev/ic/kotlin/agent/RequestFieldValue {
+}
+
+public final class dev/ic/kotlin/agent/RequestFieldValue$Array : dev/ic/kotlin/agent/RequestFieldValue {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Ldev/ic/kotlin/agent/RequestFieldValue$Array;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/RequestFieldValue$Array;Ljava/util/List;ILjava/lang/Object;)Ldev/ic/kotlin/agent/RequestFieldValue$Array;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getElements ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/RequestFieldValue$Blob : dev/ic/kotlin/agent/RequestFieldValue {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()[B
+	public fun hashCode ()I
+}
+
+public final class dev/ic/kotlin/agent/RequestFieldValue$Integer : dev/ic/kotlin/agent/RequestFieldValue {
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Ldev/ic/kotlin/agent/RequestFieldValue$Integer;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/RequestFieldValue$Integer;JILjava/lang/Object;)Ldev/ic/kotlin/agent/RequestFieldValue$Integer;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/RequestFieldValue$Text : dev/ic/kotlin/agent/RequestFieldValue {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/ic/kotlin/agent/RequestFieldValue$Text;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/RequestFieldValue$Text;Ljava/lang/String;ILjava/lang/Object;)Ldev/ic/kotlin/agent/RequestFieldValue$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/RequestIdKt {
+	public static final fun computeRequestId (Ljava/util/Map;)[B
+	public static final fun getIC_REQUEST_DOMAIN_SEPARATOR ()[B
+	public static final fun requestIdSignable ([B)[B
+}
+
+public final class dev/ic/kotlin/agent/SignedDelegation {
+	public fun <init> ([B[B)V
+	public final fun component1 ()[B
+	public final fun component2 ()[B
+	public final fun copy ([B[B)Ldev/ic/kotlin/agent/SignedDelegation;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/SignedDelegation;[B[BILjava/lang/Object;)Ldev/ic/kotlin/agent/SignedDelegation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDelegation ()[B
+	public final fun getSignature ()[B
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/SignedEnvelope {
+	public fun <init> ([B[BLjava/util/List;)V
+	public final fun component1 ()[B
+	public final fun component2 ()[B
+	public final fun component3 ()Ljava/util/List;
+	public final fun copy ([B[BLjava/util/List;)Ldev/ic/kotlin/agent/SignedEnvelope;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/agent/SignedEnvelope;[B[BLjava/util/List;ILjava/lang/Object;)Ldev/ic/kotlin/agent/SignedEnvelope;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSenderDelegation ()Ljava/util/List;
+	public final fun getSenderPubkey ()[B
+	public final fun getSenderSig ()[B
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract class dev/ic/kotlin/agent/TransportCallResponse {
+}
+
+public final class dev/ic/kotlin/agent/TransportCallResponse$Accepted : dev/ic/kotlin/agent/TransportCallResponse {
+	public static final field INSTANCE Ldev/ic/kotlin/agent/TransportCallResponse$Accepted;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/agent/TransportCallResponse$Replied : dev/ic/kotlin/agent/TransportCallResponse {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getArg ()[B
+	public fun hashCode ()I
+}
+
+public final class dev/ic/kotlin/agent/TransportException : dev/ic/kotlin/agent/AgentException {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class dev/ic/kotlin/agent/UnexpectedResponseException : dev/ic/kotlin/agent/AgentException {
+	public fun <init> (Ljava/lang/String;)V
+}
+

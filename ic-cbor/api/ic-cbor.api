@@ -1,0 +1,138 @@
+public final class dev/ic/kotlin/cbor/CborDecoder {
+	public static final field INSTANCE Ldev/ic/kotlin/cbor/CborDecoder;
+	public static final field MAX_NESTING_DEPTH I
+	public final fun decode ([B)Ldev/ic/kotlin/cbor/CborValue;
+}
+
+public final class dev/ic/kotlin/cbor/CborEncoder {
+	public static final field INSTANCE Ldev/ic/kotlin/cbor/CborEncoder;
+	public final fun encode (Ldev/ic/kotlin/cbor/CborValue;)[B
+}
+
+public final class dev/ic/kotlin/cbor/CborException : java/lang/RuntimeException {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public abstract class dev/ic/kotlin/cbor/CborValue {
+	public static final field Companion Ldev/ic/kotlin/cbor/CborValue$Companion;
+	public static final field SELF_DESCRIBE_TAG J
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborArray : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Ldev/ic/kotlin/cbor/CborValue$CborArray;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborArray;Ljava/util/List;ILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborArray;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborBigUnsigned : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (Ljava/math/BigInteger;)V
+	public final fun component1 ()Ljava/math/BigInteger;
+	public final fun copy (Ljava/math/BigInteger;)Ldev/ic/kotlin/cbor/CborValue$CborBigUnsigned;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborBigUnsigned;Ljava/math/BigInteger;ILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborBigUnsigned;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/math/BigInteger;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborBoolean : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (Z)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Ldev/ic/kotlin/cbor/CborValue$CborBoolean;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborBoolean;ZILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborBoolean;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborByteString : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBytes ()[B
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborFloat : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (D)V
+	public final fun component1 ()D
+	public final fun copy (D)Ldev/ic/kotlin/cbor/CborValue$CborFloat;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborFloat;DILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborFloat;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborMap : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (Ljava/util/Map;)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun copy (Ljava/util/Map;)Ldev/ic/kotlin/cbor/CborValue$CborMap;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborMap;Ljava/util/Map;ILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborMap;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEntries ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborNegative : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Ldev/ic/kotlin/cbor/CborValue$CborNegative;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborNegative;JILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborNegative;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborNull : dev/ic/kotlin/cbor/CborValue {
+	public static final field INSTANCE Ldev/ic/kotlin/cbor/CborValue$CborNull;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborTag : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (JLdev/ic/kotlin/cbor/CborValue;)V
+	public final fun component1 ()J
+	public final fun component2 ()Ldev/ic/kotlin/cbor/CborValue;
+	public final fun copy (JLdev/ic/kotlin/cbor/CborValue;)Ldev/ic/kotlin/cbor/CborValue$CborTag;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborTag;JLdev/ic/kotlin/cbor/CborValue;ILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborTag;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTag ()J
+	public final fun getValue ()Ldev/ic/kotlin/cbor/CborValue;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborTextString : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/ic/kotlin/cbor/CborValue$CborTextString;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborTextString;Ljava/lang/String;ILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborTextString;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$CborUnsigned : dev/ic/kotlin/cbor/CborValue {
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Ldev/ic/kotlin/cbor/CborValue$CborUnsigned;
+	public static synthetic fun copy$default (Ldev/ic/kotlin/cbor/CborValue$CborUnsigned;JILjava/lang/Object;)Ldev/ic/kotlin/cbor/CborValue$CborUnsigned;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/ic/kotlin/cbor/CborValue$Companion {
+}
+
