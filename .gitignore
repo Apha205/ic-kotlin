@@ -24,6 +24,7 @@ gradle/wrapper/gradle-wrapper.jar
 *.ipr
 *.iws
 *.kilo
+*.kotlin
 
 # OS
 .DS_Store

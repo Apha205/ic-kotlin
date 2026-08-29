@@ -1,5 +1,7 @@
 # ic-kotlin
 
+[![ic-kotlin](https://img.shields.io/maven-central/v/io.github.haven-hvn/ic-agent)](https://central.sonatype.com/artifact/io.github.haven-hvn/ic-agent)
+
 A Kotlin/Android library for building on the Internet Computer.
 Client-side scope: talk to canisters, verify replies, and decrypt
 vetKeys-encrypted content on-device.
