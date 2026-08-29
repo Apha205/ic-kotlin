@@ -1,0 +1,33 @@
+# Build outputs
+build/
+bin/
+out/
+
+# Gradle
+.gradle/
+gradle-app.properties
+gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+*.class
+*.kt.bak
+
+# Maven
+*.jar
+*.war
+*.ear
+*.pom
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+*.kilo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle local
+gradle/local.properties

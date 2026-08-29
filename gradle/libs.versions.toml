@@ -4,7 +4,7 @@ coroutines = "1.10.2"
 okhttp = "5.4.0"
 junit = "5.11.4"
 binaryCompatibility = "0.18.1"
-mavenPublish = "0.32.0"
+mavenPublish = "0.37.0"
 
 [libraries]
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
