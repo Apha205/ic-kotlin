@@ -40,15 +40,15 @@ val plaintext = ciphertext.decrypt(vetKey)
 Add one line to `app/build.gradle.kts`:
 
 ```kotlin
-implementation("dev.ic.kotlin:ic-kotlin:0.1.0")
+implementation("io.github.haven-hvn:ic-kotlin:0.1.0")
 ```
 
 Or use the BOM for per-module control:
 
 ```kotlin
-implementation(platform("dev.ic.kotlin:ic-kotlin-bom:0.1.0"))
-implementation("dev.ic.kotlin:ic-agent")
-implementation("dev.ic.kotlin:ic-crypto-vetkd")
+implementation(platform("io.github.haven-hvn:ic-kotlin-bom:0.1.0"))
+implementation("io.github.haven-hvn:ic-agent")
+implementation("io.github.haven-hvn:ic-crypto-vetkd")
 ```
 
 ## Modules

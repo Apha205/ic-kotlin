@@ -5,6 +5,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 plugins {
     alias(libs.plugins.kotlin.jvm) apply false
     alias(libs.plugins.binary.compatibility)
+    alias(libs.plugins.vanniktech.maven.publish) apply false
 }
 
 apiValidation {
@@ -13,8 +14,8 @@ apiValidation {
 }
 
 allprojects {
-    group = "dev.ic.kotlin"
-    version = "0.1.0-SNAPSHOT"
+    group = "io.github.haven-hvn"
+    version = "0.1.0"
 }
 
 subprojects {
@@ -37,6 +38,14 @@ subprojects {
         tasks.withType<Test>().configureEach {
             useJUnitPlatform()
             maxHeapSize = "2g"
+        }
+    }
+}
+
+subprojects {
+    plugins.withId("signing") {
+        extensions.configure<org.gradle.plugins.signing.SigningExtension> {
+            useGpgCmd()
         }
     }
 }
